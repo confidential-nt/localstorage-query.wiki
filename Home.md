@@ -1,7 +1,5 @@
 Welcome to the localstorage-query wiki!
 
-구현 과정에서 했었던 소소한 생각들 모음집 입니다.
-
 
 ## 목차
 
