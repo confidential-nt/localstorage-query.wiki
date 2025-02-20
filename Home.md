@@ -8,3 +8,5 @@ Welcome to the localstorage-query wiki!
 [2. 구현 과정에서 고심한 것들](https://github.com/confidential-nt/localstorage-query/wiki/%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95%EC%97%90%EC%84%9C-%EA%B3%A0%EC%8B%AC%ED%95%9C-%EA%B2%83%EB%93%A4)
 
 [3. 나 vs 무한 리렌더링](https://github.com/confidential-nt/localstorage-query/wiki/%EB%82%98-vs-%EB%AC%B4%ED%95%9C-%EB%A6%AC%EB%A0%8C%EB%8D%94%EB%A7%81)
+
+[4. 테스트 코드 추가](https://github.com/confidential-nt/localstorage-query/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%B6%94%EA%B0%80)
