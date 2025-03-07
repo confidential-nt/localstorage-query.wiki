@@ -3,6 +3,8 @@ Welcome to the localstorage-query wiki!
 
 ## 목차
 
+[0. 개발 철학](https://github.com/confidential-nt/localstorage-query/wiki/%EA%B0%9C%EB%B0%9C-%EC%B2%A0%ED%95%99)
+
 [1. 기능 요구사항](https://github.com/confidential-nt/localstorage-query/wiki/%EA%B8%B0%EB%8A%A5-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 
 [2. 구현 과정에서 고심한 것들](https://github.com/confidential-nt/localstorage-query/wiki/%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95%EC%97%90%EC%84%9C-%EA%B3%A0%EC%8B%AC%ED%95%9C-%EA%B2%83%EB%93%A4)
